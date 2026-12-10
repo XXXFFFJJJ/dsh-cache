@@ -1,0 +1,9 @@
+# dsh-cache bundle patch（本地 bundle 入口清单）
+# 方言：insert 向 profile 追加一行插件行；name 为插件包说明符，
+# 本地目录安装后按 package.json 的 name 解析。
+- insert:
+    - id: dsh-cache
+      name: '@local/dsh-cache'
+      # config:
+      #   spillChars: 4000
+      #   storageRoot: C:\Users\xf\.dsh\dsh-cache-spill

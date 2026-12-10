@@ -1,0 +1,24 @@
+{
+  "name": "@local/dsh-cache",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSH_CACHE: token reduction via spill offloading, history pruning and idempotent tool memoization",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "token-optimization",
+    "cache"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  }
+}

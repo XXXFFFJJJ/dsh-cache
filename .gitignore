@@ -1,0 +1,30 @@
+# 所有拉下来的外部插件仓库
+agent-cache-optimizer/
+agent-coderag/
+context-mode/
+dsh-live-compact-x/
+dsh-memory-plugin/
+dsh-memoryrouter/
+dsh-sieve/
+dsh-token-optimizer/
+harness-sdk/
+headroom/
+pi-toolkit/
+semantic-cache-mcp/
+dsh-memoryrouter/
+.dsh/
+.venv/
+# 你的日记、草稿笔记（全部 md 忽略，保留 README.md）
+*.md
+!README.md
+
+# 通用
+node_modules/
+.env
+*.local.json
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
+.xlsx
